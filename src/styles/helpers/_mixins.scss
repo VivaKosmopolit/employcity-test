@@ -1,0 +1,106 @@
+@use '../_variables' as *;
+@use '../helpers/functions' as *;
+
+@mixin h-1($weight: 700, $transform: uppercase) {
+  font-size: 48px;
+  line-height: 62px;
+  font-weight: $weight;
+  text-transform: $transform;
+}
+
+@mixin h-2($weight: 800, $transform: uppercase) {
+  font-size: 36px;
+  line-height: 40px;
+  font-weight: $weight;
+  text-transform: $transform;
+}
+
+@mixin h-3($weight: 800, $transform: uppercase) {
+  font-size: 32px;
+  line-height: 38px;
+  font-weight: $weight;
+  text-transform: $transform;
+}
+
+@mixin text-13($weight: 400) {
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: $weight;
+}
+
+@mixin text-16($weight: 400) {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: $weight;
+}
+
+@mixin text-18($weight: 400) {
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: $weight;
+}
+
+@mixin text-20($weight: 400) {
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: $weight;
+}
+
+@mixin flex-center($isInline: false) {
+  @if $isInline {
+    display: inline-flex;
+  } @else  {
+    display: flex;
+  }
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin button($type: 'primary', $size: 'large', $transform: null, $withIcon: false) {
+  @include flex-center;
+  box-sizing: border-box;
+  
+  @if $transform != null {
+    text-transform: $transform;
+  } @else if $withIcon {
+    text-transform: uppercase;
+  }
+  @if $size == 'large' {
+    max-height: 48px;
+    padding: 15px 10px;
+  } @else if $size == 'medium' {
+    max-height: 43px;
+    padding: 10px;
+  }
+  border: 1px solid;
+  border-radius: 4px;
+  &:hover {
+    cursor: pointer;
+    transition: all .3s;
+  }
+  @if $type == 'primary' {
+    background-color: set-color($color-blue-300);
+    border-color: set-color($color-contrast-100);
+    color: set-color($color-contrast-100);
+    &:hover {
+      background-color: set-color($color-blue-300, .8);
+    }
+  } @else if $type == 'secondary' {
+    background-color: set-color($color-contrast-100);
+    border-color: set-color($color-contrast-25);
+    color: set-color($color-contrast-50);
+    &:hover {
+      background-color: set-color($color-contrast-150);
+    }
+  }
+  @if $withIcon {
+    .button-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      margin-right: 10px;
+    }
+  }
+}

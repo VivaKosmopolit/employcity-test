@@ -1,0 +1,6 @@
+@function set-color($color, $opacity: null) {
+  @if $opacity {
+    @return RGB($color, $opacity);
+  }
+  @return RGB($color);
+}

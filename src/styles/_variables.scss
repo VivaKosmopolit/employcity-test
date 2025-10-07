@@ -1,0 +1,21 @@
+@use './helpers/functions' as *;
+
+$color-primary: var(--color-primary, (39, 39, 51));
+$color-primary-25: var(--color-primary-25, (16, 16, 29));
+$color-primary-100: var(--color-primary-100, (61, 64, 80));
+$color-primary-200: var(--color-primary-200, (39, 39, 51));
+
+$color-contrast-25: var(--color-contrast-25, (111, 109, 123));
+$color-contrast-50: var(--color-contrast-50, (42, 43, 48));
+$color-contrast-85: var(--color-contrast-85, (195, 195, 195));
+$color-contrast-100: var(--color-contrast-100, (255, 255, 255));
+$color-contrast-150: var(--color-contrast-150, (237, 237, 237));
+$color-contrast-200: var(--color-contrast-200, (187, 187, 187));
+$color-contrast-1000: var(--color-contrast-1000, (0, 0, 0));
+
+$color-blue-100: var(--color-blue-100, (62, 156, 220));
+$color-blue-200: var(--color-blue-200, (40, 102, 144));
+$color-blue-250: var(--color-blue-250, (66, 169, 237));
+$color-blue-300: var(--color-blue-300, (67, 171, 240));
+
+$container-width: 1172px;

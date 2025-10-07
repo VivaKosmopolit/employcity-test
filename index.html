@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/styles/main.css">
+    <title>Employcity test</title>
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">
+        <img src="src/img/logo.svg" alt="logo">
+      </a>
+      <button class="header__menu-toggle" aria-label="Открыть меню">
+        <span class="header__menu-line"></span>
+        <span class="header__menu-line"></span>
+        <span class="header__menu-line"></span>
+      </button>
+      <nav class="header__nav-wrapper">
+        <ul class="header__nav-list">
+          <li class="header__nav-item link-active">
+            Бизнес
+          </li>
+          <li class="header__nav-item">
+            О нас
+          </li>
+          <li class="header__nav-item">
+            Цены
+          </li>
+          <li class="header__nav-item">
+            Оформить заказ
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="main">
+    <div class="hero-section">
+      <div class="hero-section__inner">
+        <h1 class="hero-section__title">
+          <span class="marked-text">Lorem ipsum</span> dolor sit amet <br> consectetur <span class="marked-text">adipiscing</span>
+        </h1>
+        <div class="hero-section__content">
+          <div class="hero-section__features">
+            <h3 class="hero-section__feature-title">
+              At vero eos et accusamus et iusto odio dignissimos ducimus!
+            </h3>
+            <ul class="hero-section__feature-list">
+              <li class="hero-section__feature-item">
+                Totam rem aperiam eaque ipsa
+              </li>
+              <li class="hero-section__feature-item">
+                Sit voluptatem accusantium doloremque laudantium
+              </li>
+              <li class="hero-section__feature-item">
+                Sed ut perspiciatis, unde omnis iste natus error
+              </li>
+            </ul>
+          </div>
+          <div class="hero-section__buttons-wrapper">
+            <button class="hero-section__button button-primary">
+              Заказать
+            </button>
+            <button class="hero-section__button button-secondary">
+              Подробнее
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="order-section">
+      <div class="order-section__inner">
+        <div class="order-section__heading">
+          <h2 class="order-section__title">
+            Оформление <span class="marked-text">Заказа</span>
+          </h2>
+          <p class="order-section__description">
+            Перед заполнением формы ознакомьтесь с нашей схемой работы!
+          </p>
+        </div>
+        <div class="order-section__steps-wrapper">
+          <div class="order-section__step-card">
+            <div class="order-section__step-icon-wrapper">
+              <svg class="order-section__step-icon icon-search">
+                <use xlink:href="src/img/icons.svg#icon__search"></use>
+              </svg>
+            </div>
+            <span class="order-section__step-description">
+              Lorem ipsum dolor sit amet
+            </span>
+          </div>
+          <div class="order-section__step-card">
+            <div class="order-section__step-icon-wrapper">
+              <svg class="order-section__step-icon icon-percent">
+                <use xlink:href="src/img/icons.svg#icon__percent"></use>
+              </svg>
+            </div>
+            <span class="order-section__step-description">
+              Сonsecteturadipiscing elit
+            </span>
+          </div>
+          <div class="order-section__step-card">
+            <div class="order-section__step-icon-wrapper">
+              <svg class="order-section__step-icon icon-file-plus">
+                <use xlink:href="src/img/icons.svg#icon__file-plus"></use>
+              </svg>
+            </div>
+            <span class="order-section__step-description">
+              Sed do eiusmod tempor
+            </span>
+          </div>
+          <div class="order-section__step-card">
+            <div class="order-section__step-icon-wrapper">
+              <svg class="order-section__step-icon icon-message">
+                <use xlink:href="src/img/icons.svg#icon__message"></use>
+              </svg>
+            </div>
+            <span class="order-section__step-description">
+              Esse cillum dolore eu fugiat
+            </span>
+          </div>
+          <div class="order-section__step-card">
+            <div class="order-section__step-icon-wrapper">
+              <svg class="order-section__step-icon icon-money">
+                <use xlink:href="src/img/icons.svg#icon__money"></use>
+              </svg>
+            </div>
+            <span class="order-section__step-description">
+              Excepteur sint occaecat cupidatat non proident
+            </span>
+          </div>
+        </div>
+        <div class="order-section__form-wrapper">
+          <form action="#" class="order-section__form">
+            <div class="input-dropdown">
+              <div class="input-dropdown__control" tabindex="-1">
+                <input class="input-dropdown__input" type="text" placeholder="Выберите тип системы" name="system-type" />
+                <button class="input-dropdown__toggle" aria-hidden="true">▾</button>
+                <ul class="input-dropdown__list" role="listbox" aria-hidden="true">
+                  <li class="input-dropdown__item">Sed ut perspiciatis</li>
+                  <li class="input-dropdown__item">Nemo enim ipsam</li>
+                  <li class="input-dropdown__item">Et harum quidem</li>
+                  <li class="input-dropdown__item">Temporibus autem</li>
+                  <li class="input-dropdown__item">Itaque earum rerum</li>
+                </ul>
+              </div>
+            </div>
+            <label class="input-field">
+              <input class="input-field__input" type="text" placeholder="Ваш e-mail" />
+            </label>
+            <label class="input-field">
+              <input class="input-field__input" type="text" placeholder="Ваше имя" />
+            </label>
+
+            <label class="range-field" id="volume-label">
+              <div class="range-field__header">
+                <span class="range-field__title">
+                  Sed ut perspiciatis, unde omnis iste natus
+                </span>
+                <output class="range-field__output" for="volume" aria-live="polite">75%</output>
+              </div>
+              <div class="range-field__control">
+                <input
+                  class="range-field__input"
+                  id="volume"
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="75"
+                  aria-labelledby="volume-label"
+                />
+              </div>
+            </label>
+            <input type="file" id="file" class="upload-input" />
+            <label for="file" class="order-section__button add-button button-secondary">
+              <svg class="add-button__icon button-icon">
+                <use xlink:href="src/img/icons.svg#icon__file"></use>
+              </svg>
+              Прикрепить файл
+            </label>
+            <button class="order-section__button submit-button button-primary">
+              Отправить
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__copyright">
+        © 2018 «LoremIpsum.net» Все права защищены.
+      </div>
+      <div class="footer__payment-list">
+        <div class="footer__payment-item footer-item">
+          <svg class="footer-item__icon">
+            <use xlink:href="src/img/icons.svg#icon__qiwi-wallet"></use>
+          </svg>
+          <span class="footer-item__text">
+            Qiwi wallet
+          </span>
+        </div>
+        <div class="footer__payment-item footer-item">
+          <svg class="footer-item__icon">
+            <use xlink:href="src/img/icons.svg#icon__yandex-money"></use>
+          </svg>
+          <span class="footer-item__text">
+            Yandex Money
+          </span>
+        </div>
+        <div class="footer__payment-item footer-item">
+          <svg class="footer-item__icon">
+            <use xlink:href="src/img/icons.svg#icon__web-money"></use>
+          </svg>
+          <span class="footer-item__text">
+            Web Money
+          </span>
+        </div>
+      </div>
+      <div class="footer__links">
+        <div class="footer__link-item">
+          <svg class="footer-item__icon">
+            <use xlink:href="src/img/icons.svg#icon__envelope"></use>
+          </svg>
+          <a href="mailto:info@ipsum.com" class="footer__link">
+            info@ipsum.com
+          </a>
+        </div>
+        <div class="footer__link-item">
+          <svg class="footer-item__icon">
+            <use xlink:href="src/img/icons.svg#icon__vk"></use>
+          </svg>
+          <a href="vk.com/" target="_blank" class="footer__link">
+            Мы вконтакте
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.querySelectorAll('.input-dropdown').forEach(box => {
+      const input = box.querySelector('.input-dropdown__input');
+      const items = box.querySelectorAll('.input-dropdown__item');
+      
+      if (!input || !items.length) return;
+      
+      items.forEach(item => {
+        item.addEventListener('click', () => {
+          input.value = item.textContent;
+          input.focus();
+        });
+      });
+    });
+
+    (function() {
+      const input = document.getElementById('volume');
+      const output = document.querySelector('.range-field__output');
+      
+      if (!input || !output) return;
+
+      function updateUI() {
+        const val = Number(input.value);
+        const valueText = val + '%';
+        
+        output.textContent = valueText;
+        input.style.setProperty('--val', val);
+      }
+
+      input.addEventListener('input', updateUI);
+      input.addEventListener('change', updateUI);
+
+      updateUI();
+    })();
+
+    (function() {
+      const menuToggle = document.querySelector('.header__menu-toggle');
+      const navWrapper = document.querySelector('.header__nav-wrapper');
+      const navItems = document.querySelectorAll('.header__nav-item');
+      
+      if (!menuToggle || !navWrapper) return;
+
+      menuToggle.addEventListener('click', () => {
+        navWrapper.classList.toggle('active');
+        menuToggle.classList.toggle('active');
+        document.body.classList.toggle('menu-open');
+      });
+
+      navItems.forEach(item => {
+        item.addEventListener('click', () => {
+          navWrapper.classList.remove('active');
+          menuToggle.classList.remove('active');
+          document.body.classList.remove('menu-open');
+        });
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!navWrapper.contains(e.target) && !menuToggle.contains(e.target)) {
+          navWrapper.classList.remove('active');
+          menuToggle.classList.remove('active');
+          document.body.classList.remove('menu-open');
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          navWrapper.classList.remove('active');
+          menuToggle.classList.remove('active');
+          document.body.classList.remove('menu-open');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
